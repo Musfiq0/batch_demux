@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Batch Remux Tool Config",
+  "type": "object",
+  "properties": {
+    "source": {"type": ["string", "null"]},
+    "destination": {"type": ["string", "null"]},
+    "eac3to_path": {"type": ["string", "null"]},
+    "log_folder": {"type": ["string", "null"]},
+    "log_basename": {"type": "string"},
+    "recent_sources": {"type": "array", "items": {"type":"string"}},
+    "recent_destinations": {"type": "array", "items": {"type":"string"}}
+  },
+  "required": ["log_basename"]
+}

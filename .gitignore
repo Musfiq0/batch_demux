@@ -1,0 +1,40 @@
+.venv/
+dist/
+build/
+__pycache__/
+*.pyc
+*.spec
+tests/
+*.txt
+*.m2ts
+
+# IDE and editor folders
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Other application output files and logs
+*.log
+*.264
+*.265
+*.vc1
+*.m2v
+*.wav
+*.flac
+*.dts
+*.ac3
+*.thd
+*.sup
+*.aac
+*.mp3
+*.ogg
+*.mkv
+
+# Project-specific notes and reports
+IMPLEMENTATION_COMPLETE.md
+developer-notes.md
